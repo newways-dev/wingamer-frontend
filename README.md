@@ -45,15 +45,13 @@ flowchart LR
 | Notifications | react-toastify | Toast messages |
 | Icons/SVG | react-svg | SVGs imported as components |
 
-`axios` and `js-cookie` are listed in `package.json` but not used anywhere in the code — added ahead of an API/auth integration that was never part of this brief.
-
 ## Run locally
 
 ```bash
 git clone <repo-url>
 cd wingamer-frontend
-npm install
-npm start
+yarn install
+yarn start
 ```
 
 Open [http://localhost:3000](http://localhost:3000). No environment variables are required — there is no backend or external API to configure.
@@ -63,9 +61,9 @@ Open [http://localhost:3000](http://localhost:3000). No environment variables ar
 
 | Script | What it does |
 |---|---|
-| `npm start` | Starts the dev server |
-| `npm run build` | Production build |
-| `npm test` | Runs the CRA test runner (no tests are currently written) |
+| `yarn start` | Starts the dev server |
+| `yarn build` | Production build |
+| `yarn test` | Runs the CRA test runner (no tests are currently written) |
 
 </details>
 

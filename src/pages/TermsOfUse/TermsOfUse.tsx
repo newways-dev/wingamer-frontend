@@ -72,7 +72,7 @@ export const TermsOfUse = () => {
             account must not be used by anyone else. If someone else gets access
             to your account, you are responsible for all actions that are taken
             there. You can deactivate your personal account by sending an email
-            to EMAIL.
+            to info@wingamer.ru.
           </p>
         </div>
         <div className={styles.paragraph}>
@@ -123,7 +123,7 @@ export const TermsOfUse = () => {
           <p className={styles.paragraphTitle}>How to Reach Us</p>
           <p className={styles.paragraphText}>
             If you have any questions left, feel free to get in touch with us by
-            clicking the ‘Contact Us’ button or sending an email to EMAIL. We
+            clicking the ‘Contact Us’ button or sending an email to info@wingamer.ru. We
             are glad to help!
           </p>
         </div>

@@ -138,7 +138,7 @@ export const FAQ = () => {
           </p>
           <p className={styles.paragraphText}>
             If you have any questions left, feel free to get in touch with us by
-            clicking the ‘Contact Us’ button or sending an email to EMAIL. We
+            clicking the ‘Contact Us’ button or sending an email to info@wingamer.ru. We
             are glad to help!
           </p>
         </div>

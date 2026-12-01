@@ -24,8 +24,6 @@ export const Layout = ({ children }: LayoutProps) => {
   const { pathname } = useLocation()
   const dispatch = useDispatch()
 
-  console.log(pathname)
-
   useEffect(() => {
     const currentPage =
       pathname === '/'

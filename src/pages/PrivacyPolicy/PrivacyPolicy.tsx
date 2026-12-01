@@ -12,7 +12,7 @@ export const PrivacyPolicy = () => {
             in this privacy statement, is committed to protecting the privacy of
             each and every visitor to this website. The terms "you" and "your"
             relate to the user of the site in this privacy statement. The
-            WinGamer website is owned and run by COMPANY NAME. The goal of this
+            WinGamer website is owned and run by WinGamer. The goal of this
             privacy statement is to be open and honest about WinGamer's privacy
             practices and principles. It provides information on the data we
             gather from website visitors based on their use of WinGamer.ru.
@@ -101,7 +101,7 @@ export const PrivacyPolicy = () => {
           </p>
           <p className={styles.paragraphText}>
             Your game preferences can be changed along with your account
-            settings. By emailing us at EMAIL at any time, you can revoke your
+            settings. By emailing us at info@wingamer.ru at any time, you can revoke your
             registration on our website. Requests that require technical work,
             endanger others' privacy, prevent users from paying for the service,
             or prevent it from being improved may be turned down by the website.
@@ -132,7 +132,7 @@ export const PrivacyPolicy = () => {
           <p className={styles.paragraphTitle}>How to Reach Us</p>
           <p className={styles.paragraphText}>
             If you have any questions left, feel free to get in touch with us by
-            clicking the ‘Contact Us’ button or sending an email to EMAIL. We
+            clicking the ‘Contact Us’ button or sending an email to info@wingamer.ru. We
             are glad to help!
           </p>
         </div>
